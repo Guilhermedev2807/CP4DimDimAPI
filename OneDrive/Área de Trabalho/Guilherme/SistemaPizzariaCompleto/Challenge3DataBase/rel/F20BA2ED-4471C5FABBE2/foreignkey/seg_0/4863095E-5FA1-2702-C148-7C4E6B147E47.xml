@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="4863095E-5FA1-2702-C148-7C4E6B147E47" containerWithKeyObject="07BC2D7B-1C36-B14D-F7A5-0BF88F3757AA" localFKIndex="E446E17E-7B3A-0546-B941-1E05873D42FD" name="TB_LOGIN_TB_USUARIO_FK">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 17:06:41 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<referredTableLongName>TB_USUARIO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>66780ED8-E0B3-C2E3-F05D-83832A238605</referredTableID>
+<keyObject>AC93C813-0EC5-2ECD-2C57-0C5752A988F1</keyObject>
+<referredKeyID>AC93C813-0EC5-2ECD-2C57-0C5752A988F1</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_usuario</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

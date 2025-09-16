@@ -1,0 +1,105 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A1AF57D2-7022-7727-E487-04ABA5BC8A26" name="TB_META_DE_SAUDE">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:46:52 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<ordsAlias>table_4</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_meta" id="E20A9BDC-1CA0-4044-2E92-90332987260F">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:47:47 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descricao" id="E49CC9CF-3F4E-8BA1-C52E-87E884CC7194">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:48:20 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="data_inicio" id="15621E92-9E39-F0FC-C9B3-2E3257491287">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:48:42 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="data_fim" id="3A28FE9D-4C8C-ADB2-AC71-356D7CAFB0B7">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:48:56 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo_meta" id="B808DC30-EADA-DEDD-A0FC-E15CD8CCCCE2">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:49:19 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TB_USUARIO_id_usuario" id="1C75ECF7-3048-880C-98D9-2C9815CE3E70">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 17:06:28 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A690A059-AA47-C769-0426-40B12E3F7CF5" referredColumn="36C2375B-A1D9-4333-E8F5-96E1D6EDDC65"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3421500B-D489-26E9-AEA5-F55C19CAF065" name="TB_META_DE_SAUDE_PK">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:49:46 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E20A9BDC-1CA0-4044-2E92-90332987260F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1A5C8D73-17D1-5DBF-D393-BB8DC201DA6E" name="TB_META_DE_SAUDE_TB_USUARIO_FK">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 17:06:28 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1C75ECF7-3048-880C-98D9-2C9815CE3E70"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

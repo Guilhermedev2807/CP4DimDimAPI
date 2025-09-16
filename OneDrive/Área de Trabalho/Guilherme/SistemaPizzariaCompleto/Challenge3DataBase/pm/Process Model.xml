@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<ProcessModel class="oracle.dbtools.crest.model.design.process.ProcessModel" name="Process Model" id="4540C436-CF9C-5BF3-DA67-C7E0D43F8F89">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 14:08:32 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</ProcessModel>

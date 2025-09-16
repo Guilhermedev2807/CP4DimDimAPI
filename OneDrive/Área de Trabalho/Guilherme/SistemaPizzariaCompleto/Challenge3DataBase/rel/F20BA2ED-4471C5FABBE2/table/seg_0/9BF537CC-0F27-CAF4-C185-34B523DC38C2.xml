@@ -1,0 +1,140 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9BF537CC-0F27-CAF4-C185-34B523DC38C2" name="TB_LEMBRETE">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:57:19 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<ordsAlias>table_8</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_lembrete" id="21060D56-473D-7FA1-5CB2-FCFACE3B8B6A">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:57:50 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="mensagem" id="DECF6850-3DDC-AE7C-8DD5-F8DC55F810AB">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:58:55 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="data_envio" id="7606F760-E529-731B-4D66-FC014FF08F50">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:59:24 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="hora_envio" id="E7994AB3-9543-DC5C-8EFA-4A8D8A110713">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 17:00:14 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT046</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="metodo_envio" id="2D1E8C59-0055-408A-215F-6478A98BA65E">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 17:00:43 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="confirmado" id="0FDB61A3-D48F-E969-271B-314F4DBF446A">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 17:01:10 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TB_USUARIO_id_usuario" id="DF2594C7-24A0-A01B-2A6A-23AC68A5139A">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 17:06:54 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9A070C01-B865-BE8A-1BD7-DE3BBF4DCECB" referredColumn="36C2375B-A1D9-4333-E8F5-96E1D6EDDC65"/>
+</associations>
+</Column>
+<Column name="TB_CONSULTA_id_consulta" id="3AC5226D-2620-85F9-E9E2-AB3B8D385531">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 17:07:56 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DE1D86CD-BEA3-0A5E-DB92-989D738F534E" referredColumn="DBEF39BB-7E8F-72D6-49F9-CCC0CDDD4776"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B12A88BA-1C2C-ABAD-CE63-EE2891E28AC3" name="TB_LEMBRETE_PK">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 17:01:26 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="21060D56-473D-7FA1-5CB2-FCFACE3B8B6A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B86BD175-260E-DC50-711C-CF93D0AF05AE" name="TB_LEMBRETE_TB_USUARIO_FK">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 17:06:54 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DF2594C7-24A0-A01B-2A6A-23AC68A5139A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D9B479B5-B128-EA97-1607-AB3C7920C3F7" name="TB_LEMBRETE_TB_CONSULTA_FK">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 17:07:56 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3AC5226D-2620-85F9-E9E2-AB3B8D385531"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

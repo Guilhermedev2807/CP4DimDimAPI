@@ -1,0 +1,70 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="66780ED8-E0B3-C2E3-F05D-83832A238605" name="TB_USUARIO">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:50:10 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<ordsAlias>table_5</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_usuario" id="36C2375B-A1D9-4333-E8F5-96E1D6EDDC65">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:50:43 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nome" id="1F283D24-7413-62C3-DD58-886EC59AEFC5">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:51:01 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="email" id="9BB4E7E6-C59C-9524-432A-B48130A8BFEA">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:51:25 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefone" id="39CC4B2F-198C-3307-34DE-714B801FD5E1">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:51:47 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="AC93C813-0EC5-2ECD-2C57-0C5752A988F1" name="TB_USUARIO_PK">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 16:52:02 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="36C2375B-A1D9-4333-E8F5-96E1D6EDDC65"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

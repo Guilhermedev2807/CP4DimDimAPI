@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E3F65D64-84E9-1031-98C7-B413CA151A53" containerWithKeyObject="17B1E2AE-59E7-5ABC-426F-D7F72912BF60" localFKIndex="4ABA4A02-1455-A3B0-AF00-9C5B6BCD1A0B" name="TB_CONSULTA_TB_META_DE_SAUDE_FK">
+<createdBy>User</createdBy>
+<createdTime>2025-09-16 17:06:02 UTC</createdTime>
+<ownerDesignName>Challenge3DataBase</ownerDesignName>
+<referredTableLongName>TB_META_DE_SAUDE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A1AF57D2-7022-7727-E487-04ABA5BC8A26</referredTableID>
+<keyObject>3421500B-D489-26E9-AEA5-F55C19CAF065</keyObject>
+<referredKeyID>3421500B-D489-26E9-AEA5-F55C19CAF065</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_meta</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
