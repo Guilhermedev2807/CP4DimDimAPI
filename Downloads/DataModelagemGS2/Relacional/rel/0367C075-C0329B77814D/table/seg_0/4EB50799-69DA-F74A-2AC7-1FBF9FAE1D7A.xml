@@ -1,0 +1,134 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="4EB50799-69DA-F74A-2AC7-1FBF9FAE1D7A" name="TB_REGISTRO_ROTINA">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:29:45 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<ordsAlias>table_8</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_REGISTRO" id="1F06888A-10C8-B5B8-4660-4798B6EC572F">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:32:21 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DATA_REGISTRO" id="87992F5E-590C-F8FD-179B-7AA50C77EAB0">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:32:21 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="HORAS_TRABALHADAS" id="5F2756F7-114C-A24F-BF0E-EA065C24C35C">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:32:21 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<constraintName>TB_REGISTRO_ROTINA_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="INTENSIDADE_REUNIOES" id="682A6BA4-700C-489D-AF94-D08A1BE96DC1">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:32:21 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<constraintName>TB_REGISTRO_ROTINA_ck</constraintName>
+<constraintNotes><![CDATA[INTENSIDADE_REUNIOES IN ('Baixa', 'Media', 'Alta')
+]]></constraintNotes>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NIVEL_ESTRESSE" id="9FC40460-C5CF-FB3F-01BE-4EA38BE15333">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:32:21 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<constraintName>TB_REGISTRO_ROTINA_ck</constraintName>
+<constraintNotes><![CDATA[NIVEL_ESTRESSE IN ('Baixo', 'Moderado', 'Alto', 'Critico')]]></constraintNotes>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCRICAO" id="06886908-C029-EB34-50C8-B8CA34F76382">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:32:21 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TB_FUNCIONARIO_ID_FUNCIONARIO" id="7EC9C0F8-D3D0-9B35-B940-E75A436908BA">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:46:34 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DE76D3A2-E276-2216-83B5-D9043C67CBB0" referredColumn="7226FA6D-011F-1AA8-7091-ADA66FAD6AAF"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B8ADA20F-8A85-4CF6-514A-F08531339B62" name="TB_REGISTRO_ROTINA_PK">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:32:21 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1F06888A-10C8-B5B8-4660-4798B6EC572F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="308B89F1-C657-A6CC-6383-40B921C9C4F7" name="TB_REGISTRO_ROTINA__UN">
+<createdBy>User</createdBy>
+<createdTime>2025-11-23 18:50:47 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="87992F5E-590C-F8FD-179B-7AA50C77EAB0"/>
+<colUsage columnID="7EC9C0F8-D3D0-9B35-B940-E75A436908BA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="96669AC3-0A74-1F75-E5AD-8CD8741B3266" name="TB_REGISTRO_ROTINA_TB_FUNCIONARIO_FK">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:46:34 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7EC9C0F8-D3D0-9B35-B940-E75A436908BA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

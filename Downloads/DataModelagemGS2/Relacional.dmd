@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Relacional" id="C1C291CC-46B3-E53B-97D4-D0DC5A1C55F2" version="3.5">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 20:58:28 UTC</createdTime>
+<ownerDesignName>modelagem</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>C1C291CC-46B3-E53B-97D4-D0DC5A1C55F2</designId>
+</OSDM_Design>

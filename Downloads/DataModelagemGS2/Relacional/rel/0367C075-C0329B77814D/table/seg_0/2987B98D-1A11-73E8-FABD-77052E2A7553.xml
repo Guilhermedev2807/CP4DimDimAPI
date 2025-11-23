@@ -1,0 +1,84 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2987B98D-1A11-73E8-FABD-77052E2A7553" name="TB_PLANO">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:35:07 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<ordsAlias>table_10</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_PLANO" id="487E06A7-CEB9-28C0-6F98-073DDD9A4FAE">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:40:24 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOME_PLANO" id="AE7CFDAF-42FB-61A1-4D6E-DD257E38DDFE">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:40:24 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="VALOR_MENSAL_POR_LICENCA" id="6FB76B1D-2196-E63C-4A1F-84F2ABAD25EB">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:40:24 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<constraintName>TB_PLANO_ck</constraintName>
+<constraintNotes><![CDATA[valor >= 0]]></constraintNotes>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCRICAO" id="FDE42DBD-EA34-136C-6FF4-99B5D35E8EFE">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:40:24 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="226E2684-CD36-BCF2-0F97-E977B627FC73" name="TB_PLANO_PK">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:40:42 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="487E06A7-CEB9-28C0-6F98-073DDD9A4FAE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="52A580B2-FA9D-61DE-C3AB-41F9338E5BBD" name="TB_PLANO__UN">
+<createdBy>User</createdBy>
+<createdTime>2025-11-23 18:48:30 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AE7CFDAF-42FB-61A1-4D6E-DD257E38DDFE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

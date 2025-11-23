@@ -1,0 +1,109 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0B752A38-F4B6-E471-D451-3DBBB0296A8A" name="TB_FUNCIONARIO">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:00:02 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<ordsAlias>table_4</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_FUNCIONARIO" id="7226FA6D-011F-1AA8-7091-ADA66FAD6AAF">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:00:40 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ID_GESTOR" id="C0FDCB9C-1AB4-07DD-E689-56FB0AD8986D">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:00:40 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<constraintName>TB_FUNCIONARIO_ck</constraintName>
+<constraintNotes><![CDATA[ID_GESTOR <> ID_FUNCIONARIO]]></constraintNotes>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FD6AF269-B01D-1522-14A7-0955A145CE25" referredColumn="7226FA6D-011F-1AA8-7091-ADA66FAD6AAF"/>
+</associations>
+</Column>
+<Column name="CARGO_ID_CARGO" id="F3010C85-546F-6104-0B97-5712058C35AF">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:07:04 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="102FD456-030E-FEB6-61F6-AE59E765A42B" referredColumn="A74EFA07-6B3E-88E5-4E5B-7C88D8B49256"/>
+</associations>
+</Column>
+<Column name="TB_EMPRESA_ID_EMPRESA" id="9073792F-7A2E-596B-895D-4E5510C031A2">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:44:32 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D9989CED-1B6A-E2F2-92B3-031D2C6B0896" referredColumn="1B4251E5-E928-8B8E-D2D3-010D1E5BA34F"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="35B49E90-8168-77D3-BB4D-4946E2DB813B" name="TB_FUNCIONARIO_PK">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:02:39 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7226FA6D-011F-1AA8-7091-ADA66FAD6AAF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6D5CA26F-7080-2F8A-DF05-1DED2A1E92A0" name="TB_FUNCIONARIO_CARGO_FK">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:07:04 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F3010C85-546F-6104-0B97-5712058C35AF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D4BC4FF5-B9C1-4F58-AD66-291C352EAF81" name="TB_FUNCIONARIO_TB_FUNCIONARIO_FK">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:18:05 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C0FDCB9C-1AB4-07DD-E689-56FB0AD8986D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6987E140-AB4C-8F6D-1422-1D8758898640" name="TB_FUNCIONARIO_TB_EMPRESA_FK">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:44:32 UTC</createdTime>
+<ownerDesignName>Relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9073792F-7A2E-596B-895D-4E5510C031A2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
