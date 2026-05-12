@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="F970FB7D-3E8A-D396-FC26-DF039DCAAA8C" mainViewID="9ABB55D0-DA24-3AEF-B7CB-4C06FEFFD596">
+<createdBy>User</createdBy>
+<createdTime>2026-05-11 23:18:41 UTC</createdTime>
+<ownerDesignName>Sprint1Data</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

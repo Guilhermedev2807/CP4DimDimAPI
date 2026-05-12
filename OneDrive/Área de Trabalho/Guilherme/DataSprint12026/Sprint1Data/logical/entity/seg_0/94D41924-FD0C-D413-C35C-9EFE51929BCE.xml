@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="94D41924-FD0C-D413-C35C-9EFE51929BCE" name="TB_USUARIO">
+<createdBy>User</createdBy>
+<createdTime>2026-05-12 02:33:38 UTC</createdTime>
+<ownerDesignName>Sprint1Data</ownerDesignName>
+<engineerTo>
+<item key="752A3B63-AC21-B3A4-66AC-8721755A4285" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_usuario" id="AEB393BC-611D-1443-BA6A-4C323438630D">
+<createdBy>User</createdBy>
+<createdTime>2026-05-12 02:33:52 UTC</createdTime>
+<ownerDesignName>Sprint1Data</ownerDesignName>
+<engineerTo>
+<item key="752A3B63-AC21-B3A4-66AC-8721755A4285" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nome" id="15997CB5-44C0-9A5F-FCC0-40378FEFE2C1">
+<createdBy>User</createdBy>
+<createdTime>2026-05-12 02:34:12 UTC</createdTime>
+<ownerDesignName>Sprint1Data</ownerDesignName>
+<engineerTo>
+<item key="752A3B63-AC21-B3A4-66AC-8721755A4285" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="email" id="BAAF2491-F547-6865-F6C2-AB09925D9984">
+<createdBy>User</createdBy>
+<createdTime>2026-05-12 02:35:25 UTC</createdTime>
+<ownerDesignName>Sprint1Data</ownerDesignName>
+<engineerTo>
+<item key="752A3B63-AC21-B3A4-66AC-8721755A4285" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="senha" id="C6B47E3A-9289-C2B5-9D7C-F00EBF9E4B82">
+<createdBy>User</createdBy>
+<createdTime>2026-05-12 02:37:34 UTC</createdTime>
+<ownerDesignName>Sprint1Data</ownerDesignName>
+<engineerTo>
+<item key="752A3B63-AC21-B3A4-66AC-8721755A4285" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="7B17EAEE-A287-C2EC-7614-7F7A7EEE8C2B" name="TB_USUARIO PK">
+<createdBy>User</createdBy>
+<createdTime>2026-05-12 02:34:06 UTC</createdTime>
+<ownerDesignName>Sprint1Data</ownerDesignName>
+<engineerTo>
+<item key="752A3B63-AC21-B3A4-66AC-8721755A4285" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>AEB393BC-611D-1443-BA6A-4C323438630D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

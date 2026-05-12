@@ -1,0 +1,30 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="94BD796B-D03B-D51C-F8E0-0657EC600458" name="TB_PET">
+<createdBy>User</createdBy>
+<createdTime>2026-05-12 02:38:26 UTC</createdTime>
+<ownerDesignName>Sprint1Data</ownerDesignName>
+<engineerTo>
+<item key="752A3B63-AC21-B3A4-66AC-8721755A4285" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Attribute_1" id="D46D6322-F6A6-3707-A980-8F9D425F4459">
+<createdBy>User</createdBy>
+<createdTime>2026-05-12 02:39:26 UTC</createdTime>
+<ownerDesignName>Sprint1Data</ownerDesignName>
+<engineerTo>
+<item key="752A3B63-AC21-B3A4-66AC-8721755A4285" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

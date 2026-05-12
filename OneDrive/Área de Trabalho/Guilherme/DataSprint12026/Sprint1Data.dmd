@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Sprint1Data" id="C3945BA1-1AC0-B8E6-B412-41570D2BA9E9" version="3.5">
+<createdBy>User</createdBy>
+<createdTime>2026-05-11 23:18:41 UTC</createdTime>
+<ownerDesignName>Sprint1Data</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>C3945BA1-1AC0-B8E6-B412-41570D2BA9E9</designId>
+</OSDM_Design>
