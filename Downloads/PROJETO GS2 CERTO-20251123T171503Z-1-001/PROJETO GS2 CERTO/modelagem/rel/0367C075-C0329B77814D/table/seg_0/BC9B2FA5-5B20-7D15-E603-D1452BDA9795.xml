@@ -1,0 +1,107 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BC9B2FA5-5B20-7D15-E603-D1452BDA9795" name="TB_LOGIN">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:00:51 UTC</createdTime>
+<ownerDesignName>modelagem</ownerDesignName>
+<ordsAlias>table_5</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_LOGIN" id="49E9D770-1C28-20B2-A7A3-56FB96CE89DC">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:02:11 UTC</createdTime>
+<ownerDesignName>modelagem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="USUARIO" id="D2C986F1-B3E3-99DA-0760-7C3D0B66A2DB">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:02:11 UTC</createdTime>
+<ownerDesignName>modelagem</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SENHA" id="3A6246BD-1F42-2C3F-A690-96A14B84DA48">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:02:11 UTC</createdTime>
+<ownerDesignName>modelagem</ownerDesignName>
+<constraintName>TB_LOGIN_ck</constraintName>
+<constraintNotes><![CDATA[LENGTH(SENHA) >= 8]]></constraintNotes>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DATA_ACESSO" id="B8C24D24-260A-9A79-CCBF-C021AAAC6B05">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:02:11 UTC</createdTime>
+<ownerDesignName>modelagem</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TB_FUNCIONARIO_ID_FUNCIONARIO" id="15F7DF8C-0F99-CABB-4910-83087D35330E">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:02:42 UTC</createdTime>
+<ownerDesignName>modelagem</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="AD298F3C-A574-5DF0-70F9-DC495F16740B" referredColumn="7226FA6D-011F-1AA8-7091-ADA66FAD6AAF"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="49A9400B-D286-CB23-519A-5B966D2A2F76" name="TB_LOGIN_PK">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:02:11 UTC</createdTime>
+<ownerDesignName>modelagem</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="49E9D770-1C28-20B2-A7A3-56FB96CE89DC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F1070D1F-1850-E3BF-13FC-467D61333E52" name="TB_LOGIN__UN">
+<createdBy>User</createdBy>
+<createdTime>2025-11-23 18:47:38 UTC</createdTime>
+<ownerDesignName>modelagem</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D2C986F1-B3E3-99DA-0760-7C3D0B66A2DB"/>
+<colUsage columnID="15F7DF8C-0F99-CABB-4910-83087D35330E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2FDF22BA-B613-D1CC-909F-843733B258C0" name="TB_LOGIN_TB_FUNCIONARIO_FK">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:02:42 UTC</createdTime>
+<ownerDesignName>modelagem</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="15F7DF8C-0F99-CABB-4910-83087D35330E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

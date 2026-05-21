@@ -1,0 +1,106 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="675DF043-4961-7FB4-95B4-FAF6B34EE7A5" name="TB_EMPRESA">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:33:13 UTC</createdTime>
+<ownerDesignName>RelacionalGS</ownerDesignName>
+<ordsAlias>table_9</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_EMPRESA" id="1B4251E5-E928-8B8E-D2D3-010D1E5BA34F">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:34:30 UTC</createdTime>
+<ownerDesignName>RelacionalGS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOME_EMPRESA" id="3B21CB24-D498-5682-96B5-9BCF67A8C017">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:34:30 UTC</createdTime>
+<ownerDesignName>RelacionalGS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CNPJ" id="3A8C4422-38A5-AA05-75CE-B70802DBA56E">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:34:30 UTC</createdTime>
+<ownerDesignName>RelacionalGS</ownerDesignName>
+<constraintName>TB_EMPRESA_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>18</dataTypeSize>
+<ownDataTypeParameters>18,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DATA_ADESSAO" id="08DF2C55-66B3-0B29-FF91-CAB1F1589617">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:34:30 UTC</createdTime>
+<ownerDesignName>RelacionalGS</ownerDesignName>
+<constraintName>TB_EMPRESA_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TB_PLANO_ID_PLANO" id="237DC8A4-EF43-FF09-C4E9-57DAECFB2C41">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:40:48 UTC</createdTime>
+<ownerDesignName>RelacionalGS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="21C94434-40C7-9EC1-C027-D04FB18972B1" referredColumn="487E06A7-CEB9-28C0-6F98-073DDD9A4FAE"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6064EB1C-7168-3917-6AA0-F44798D24C64" name="TB_EMPRESA_PK">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:44:28 UTC</createdTime>
+<ownerDesignName>RelacionalGS</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1B4251E5-E928-8B8E-D2D3-010D1E5BA34F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="14842E84-BFE4-855F-F769-D3F464143C42" name="TB_EMPRESA__UN">
+<createdBy>User</createdBy>
+<createdTime>2025-11-23 18:45:34 UTC</createdTime>
+<ownerDesignName>RelacionalGS</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3A8C4422-38A5-AA05-75CE-B70802DBA56E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F91B43A8-129D-F197-37D8-5CE2ADE5E84B" name="TB_EMPRESA_TB_PLANO_FK">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:40:48 UTC</createdTime>
+<ownerDesignName>RelacionalGS</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="237DC8A4-EF43-FF09-C4E9-57DAECFB2C41"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

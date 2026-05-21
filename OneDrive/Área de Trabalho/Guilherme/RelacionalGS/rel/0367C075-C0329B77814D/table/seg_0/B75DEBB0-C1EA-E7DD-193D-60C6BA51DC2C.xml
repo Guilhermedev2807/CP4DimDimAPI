@@ -1,0 +1,71 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B75DEBB0-C1EA-E7DD-193D-60C6BA51DC2C" name="TB_CARGO">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:03:13 UTC</createdTime>
+<ownerDesignName>RelacionalGS</ownerDesignName>
+<ordsAlias>table_6</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_CARGO" id="A74EFA07-6B3E-88E5-4E5B-7C88D8B49256">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:06:11 UTC</createdTime>
+<ownerDesignName>RelacionalGS</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NOME_CARGO" id="0DC0CF06-9A9F-E59C-7746-33A8351DCE29">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:06:11 UTC</createdTime>
+<ownerDesignName>RelacionalGS</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NIVEL_HIERARQUIA" id="B51B6EE5-694F-EFB6-97D3-2D0717443DE5">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:06:11 UTC</createdTime>
+<ownerDesignName>RelacionalGS</ownerDesignName>
+<constraintName>TB_CARGO_ck</constraintName>
+<constraintNotes><![CDATA[NIVEL_HIERARQUIA IN ('Junior', 'Pleno', 'Senior', 'Gerencia', 'Diretoria')]]></constraintNotes>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E46327D9-5DAA-8EC7-4324-09C1F66AD4A8" name="CARGO_PK">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:07:02 UTC</createdTime>
+<ownerDesignName>RelacionalGS</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A74EFA07-6B3E-88E5-4E5B-7C88D8B49256"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B5B4152B-E115-8F86-64C7-45D2CEAA890F" name="TB_CARGO__UN">
+<createdBy>User</createdBy>
+<createdTime>2025-11-23 18:49:32 UTC</createdTime>
+<ownerDesignName>RelacionalGS</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0DC0CF06-9A9F-E59C-7746-33A8351DCE29"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

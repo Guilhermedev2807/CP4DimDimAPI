@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="DE76D3A2-E276-2216-83B5-D9043C67CBB0" containerWithKeyObject="4EB50799-69DA-F74A-2AC7-1FBF9FAE1D7A" localFKIndex="96669AC3-0A74-1F75-E5AD-8CD8741B3266" name="TB_REGISTRO_ROTINA_TB_FUNCIONARIO_FK">
+<createdBy>Eduardo</createdBy>
+<createdTime>2025-11-20 21:46:34 UTC</createdTime>
+<ownerDesignName>RelacionalGS</ownerDesignName>
+<referredTableLongName>TB_FUNCIONARIO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>0B752A38-F4B6-E471-D451-3DBBB0296A8A</referredTableID>
+<keyObject>35B49E90-8168-77D3-BB4D-4946E2DB813B</keyObject>
+<referredKeyID>35B49E90-8168-77D3-BB4D-4946E2DB813B</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_FUNCIONARIO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
